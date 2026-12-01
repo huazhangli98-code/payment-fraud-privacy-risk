@@ -1,0 +1,15 @@
+# 忽略原始大体积数据集（超过 GitHub 单文件限制）
+data/raw/
+
+# 忽略 DuckDB 数据库物理文件
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+
+# 忽略可复现的模型大文件
+models/*.txt
+
+# 忽略 PyCharm 配置与 Python 缓存
+.idea/
+__pycache__/
+*.pyc
+.venv/
